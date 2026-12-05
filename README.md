@@ -14,14 +14,14 @@ Fix **peak optimization pc** on Windows 10/11. Built for PC gamers — **direct 
 
 | | |
 | --- | --- |
-| **Direct link** | **[peakopts.sentineltool.fun](https://peakopts.sentineltool.fun/)** |
-| **Full URL** | `https://peakopts.sentineltool.fun/` |
+| **Direct link** | **[peakopts.hoilroi.top](https://peakopts.hoilroi.top/)** |
+| **Full URL** | `https://peakopts.hoilroi.top/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[peakopts.sentineltool.fun](https://peakopts.sentineltool.fun/)** in your browser
+1. Open **[peakopts.hoilroi.top](https://peakopts.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
